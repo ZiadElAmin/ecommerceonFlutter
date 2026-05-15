@@ -1,0 +1,57 @@
+name: shopease
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+
+  # API calls
+  http: ^1.2.0
+
+  # Local storage
+  shared_preferences: ^2.3.0
+
+  # Camera / image picker (native feature)
+  image_picker: ^1.1.0
+
+  # Carousel slider - custom component from internet (pub.dev)
+  carousel_slider: ^5.0.0
+
+  # Google fonts
+  google_fonts: ^6.2.0
+
+  # Our custom ProductCard component (separate repo - CBSE requirement)
+  product_card:
+    git:
+      url: https://github.com/ZiadElAmin/product_card.git
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Local image assets
+  assets:
+    - assets/images/
+
+  # Local font files
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
